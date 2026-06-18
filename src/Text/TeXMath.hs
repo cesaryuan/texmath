@@ -57,11 +57,13 @@ texToMMLWithChangeIdent dt s =
 
 module Text.TeXMath ( readMathML,
                       readOMML,
+                      readMTEF,
                       readTeX,
                       writeTeX,
                       writeTeXWith,
                       addLaTeXEnvironment,
                       writeEqn,
+                      writeMTEF,
                       writeStarMath,
                       writeTypst,
                       writeOMML,
@@ -74,11 +76,13 @@ where
 import Text.TeXMath.Readers.TeX
 import Text.TeXMath.Readers.MathML
 import Text.TeXMath.Readers.OMML
+import Text.TeXMath.Readers.MTEF
 import Text.TeXMath.Writers.MathML
 import Text.TeXMath.Writers.OMML
 import Text.TeXMath.Writers.Pandoc
 import Text.TeXMath.Writers.TeX
 import Text.TeXMath.Writers.Eqn
+import Text.TeXMath.Writers.MTEF
 import Text.TeXMath.Writers.StarMath
 import Text.TeXMath.Writers.Typst
 import Text.TeXMath.Types

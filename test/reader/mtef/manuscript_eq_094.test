@@ -1,0 +1,48 @@
+<<< mtef
+050100070844534d54370001665c54655820496e707574204c616e6775616765005c70695f695e7b2874297d3d5c667261637b505f7b746f74616c2c697d5e7b2874297d7d7b5c73756d5f7b765f6a5c696e20565f747d505f7b746f74616c2c6a7d5e7b2874297d7d001357696e416c6c4261736963436f6465506167657300110554696d6573204e657720526f6d616e00110353796d626f6c001105436f7572696572204e65770011044d54204578747261001357696e416c6c436f64655061676573001106cbcecce500120008212f458f442f4150f4100f475f4150f21f1e4150f4150f4100f445f425f48f425f4100f4100f435f4100f48f45f42a5f48f48f4100f4100f40f48f417f48f4100f412a5f445f45f45f45f45f410f0c0100010001020202020002000101010003000100040005000a010010000000000000000f01020484c003700f0003001d00000b01000f010200836900000f0001000f0102008228000200837400020082290000000a0204863d003d03000b00000f0001000f0102008350000f0003001d00000b01000f0102008374000200836f00020083740002008361000200836c000200822c000200836900000f0001000f010200822800020083740002008229000000000a0f0001000f0103001050000f0001000f0102008350000f0003001d00000b01000f0102008374000200836f00020083740002008361000200836c000200822c000200836a00000f0001000f010200822800020083740002008229000000000f0001000f0102008376000f0003001b00000c01000f010200836a00000f000101000b0f010204860822ce02008356000f0003001b00000c01000f010200837400000f00010100000b0f0101010d0204861122e50000000000
+>>> native
+[ ESubsup
+    (EIdentifier "\960")
+    (EIdentifier "i")
+    (EGrouped
+       [ ESymbol Open "(" , EIdentifier "t" , ESymbol Close ")" ])
+, ESymbol Rel "="
+, EFraction
+    NormalFrac
+    (ESubsup
+       (EIdentifier "P")
+       (EGrouped
+          [ EIdentifier "t"
+          , EIdentifier "o"
+          , EIdentifier "t"
+          , EIdentifier "a"
+          , EIdentifier "l"
+          , ESymbol Pun ","
+          , EIdentifier "i"
+          ])
+       (EGrouped
+          [ ESymbol Open "(" , EIdentifier "t" , ESymbol Close ")" ]))
+    (EGrouped
+       [ EUnder
+           True
+           (ESymbol Op "\8721")
+           (EGrouped
+              [ ESub (EIdentifier "v") (EIdentifier "j")
+              , ESymbol Rel "\8712"
+              , ESub (EIdentifier "V") (EIdentifier "t")
+              ])
+       , ESubsup
+           (EIdentifier "P")
+           (EGrouped
+              [ EIdentifier "t"
+              , EIdentifier "o"
+              , EIdentifier "t"
+              , EIdentifier "a"
+              , EIdentifier "l"
+              , ESymbol Pun ","
+              , EIdentifier "j"
+              ])
+           (EGrouped
+              [ ESymbol Open "(" , EIdentifier "t" , ESymbol Close ")" ])
+       ])
+]

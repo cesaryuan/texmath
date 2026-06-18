@@ -33,9 +33,11 @@ main = do
   texReaderTests <- getFiles "test/reader/tex"
   mmlReaderTests <- getFiles "test/reader/mml"
   ommlReaderTests <- getFiles "test/reader/omml"
+  mtefReaderTests <- getFiles "test/reader/mtef"
   texWriterTests <- getFiles "test/writer/tex"
   mmlWriterTests <- getFiles "test/writer/mml"
   ommlWriterTests <- getFiles "test/writer/omml"
+  mtefWriterTests <- getFiles "test/writer/mtef"
   eqnWriterTests <- getFiles "test/writer/eqn"
   starmathWriterTests <- getFiles "test/writer/starmath"
   typstWriterTests <- getFiles "test/writer/typst"
@@ -58,11 +60,13 @@ main = do
              [ testGroup "tex" $ map toGoldenTest texReaderTests
              , testGroup "mml" $ map toGoldenTest mmlReaderTests
              , testGroup "omml" $ map toGoldenTest ommlReaderTests
+             , testGroup "mtef" $ map toGoldenTest mtefReaderTests
              ],
              testGroup "writer"
              [ testGroup "tex" $ map toGoldenTest texWriterTests
              , testGroup "mml" $ map toGoldenTest mmlWriterTests
              , testGroup "omml" $ map toGoldenTest ommlWriterTests
+             , testGroup "mtef" $ map toGoldenTest mtefWriterTests
              , testGroup "eqn" $ map toGoldenTest eqnWriterTests
              , testGroup "starmath" $ map toGoldenTest starmathWriterTests
              , testGroup "typst" $ map toGoldenTest typstWriterTests
@@ -137,6 +141,7 @@ readers = [ ("tex", readTeX)
           , ("mml", readMathML)
           , ("mathml", readMathML)
           , ("omml", readOMML)
+          , ("mtef", readMTEF)
           , ("native", readEither)
           ]
 
@@ -149,6 +154,7 @@ writers :: [(T.Text, [Exp] -> T.Text)]
 writers = [ ("mml", T.pack . ppTopElement . writeMathML DisplayBlock)
           , ("tex", writeTeX)
           , ("omml", T.pack . ppTopElement . writeOMML DisplayBlock)
+          , ("mtef", writeMTEF DisplayBlock)
           , ("eqn", writeEqn DisplayBlock)
           , ("starmath", writeStarMath DisplayBlock)
           , ("starmath-inline", writeStarMath DisplayInline)

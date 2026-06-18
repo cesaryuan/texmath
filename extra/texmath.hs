@@ -44,6 +44,7 @@ readers = [
     ("tex", readTeX)
   , ("mathml", readMathML)
   , ("omml", readOMML)
+  , ("mtef", readMTEF)
   , ("native", readNative)]
 
 readNative :: T.Text -> Either T.Text [Exp]
@@ -60,6 +61,7 @@ writers = [
   , ("eqn", StringWriter writeEqn)
   , ("typst", StringWriter writeTypst)
   , ("omml",  XMLWriter writeOMML)
+  , ("mtef", StringWriter writeMTEF)
   , ("xhtml",   XMLWriter (\dt e -> inHtml (writeMathML dt e)))
   , ("mathml",   XMLWriter writeMathML)
   , ("starmath", StringWriter writeStarMath)

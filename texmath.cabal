@@ -96,6 +96,7 @@ Library
                          Text.TeXMath.Readers.MathML.MMLDict,
                          Text.TeXMath.Readers.MathML.EntityMap,
                          Text.TeXMath.Readers.OMML,
+                         Text.TeXMath.Readers.MTEF,
                          Text.TeXMath.Writers.MathML,
                          Text.TeXMath.Writers.OMML,
                          Text.TeXMath.Writers.Pandoc,
@@ -103,11 +104,13 @@ Library
                          Text.TeXMath.Writers.StarMath,
                          Text.TeXMath.Writers.Typst,
                          Text.TeXMath.Writers.Eqn,
+                         Text.TeXMath.Writers.MTEF,
                          Text.TeXMath.Unicode.ToUnicode,
                          Text.TeXMath.Unicode.ToTeX,
                          Text.TeXMath.Unicode.Fonts
                          Text.TeXMath.Shared
-    Other-modules:       Text.TeXMath.Readers.TeX.Commands
+    Other-modules:       Text.TeXMath.MTEF
+                         Text.TeXMath.Readers.TeX.Commands
                          Paths_texmath
     if impl(ghc >= 6.12)
       Ghc-Options:     -Wall -fno-warn-unused-do-bind
